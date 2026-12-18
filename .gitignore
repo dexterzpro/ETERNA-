@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+
+# Entorno
+.env
+.env.local
+.env.*.local
+
+# QA y capturas locales
+shots/
+.taste-skill/
+qa-*.mjs
+qa-*.json
+qa-*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
